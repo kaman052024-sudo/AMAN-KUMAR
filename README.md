@@ -1,2 +1,20 @@
-# AMAN-KUMAR
-Hi, I’m Aman Kumar, a B.Tech student in Computer Science and Engineering at ITM Skills University. I’m building my foundation in computer science and exploring how software can solve real-world problems.  I use GitHub to share projects, practice what I learn, and track my progress as a developer. I’m interested in growing my technical skills
+# Hi, I'm Aman Kumar! 👋
+
+### About Me
+- 🎓 B.Tech CSE Student
+- 💻 Interested in Programming and Technology
+- 🌱 Currently Learning Git and GitHub
+- 📸 Interested in Photography and Video Editing
+
+### Skills
+- HTML
+- CSS
+- Python
+- Git & GitHub
+
+### Connect With Me
+- GitHub: https://github.com/kaman052024-sudo/AMAN-KUMAR/edit/main/README.md
+- linkdin: https://www.linkedin.com/in/aman-kumar-b73b363b4/
+- instagram: https://www.instagram.com/_aman26.__?evlk=MXVxYWdwMGVyNmRndg%3D%3D&utm_source=qr
+- Email: kaman052024@gmail.com
+  
