@@ -1,20 +1,28 @@
-# Hi, I'm Aman Kumar! 👋
+💫 About Me:
+BTECH CSE Journey
+startup and entrepreneurial interests
+AI, technology and coding projects
+teamwork , leadership and management
+current learning and career goals
 
-### About Me
-- 🎓 B.Tech CSE Student
-- 💻 Interested in Programming and Technology
-- 🌱 Currently Learning Git and GitHub
-- 📸 Interested in Photography and Video Editing
+🌐 Socials:
+Instagram LinkedIn email
 
-### Skills
-- HTML
-- CSS
-- Python
-- Git & GitHub
+💻 Tech Stack:
+CSS3 HTML5 JavaScript Python Canva Xbox Steam Git GitHub PlayStation Network Ubisoft
 
-### Connect With Me
-- GitHub: https://github.com/kaman052024-sudo/AMAN-KUMAR/edit/main/README.md
-- linkdin: https://www.linkedin.com/in/aman-kumar-b73b363b4/
-- instagram: https://www.instagram.com/_aman26.__?evlk=MXVxYWdwMGVyNmRndg%3D%3D&utm_source=qr
-- Email: kaman052024@gmail.com
-  
+📊 GitHub Stats:
+
+
+
+
+🏆 GitHub Trophies
+
+
+✍️ Random Dev Quote
+
+
+🔝 Top Contributed Repo
+
+
+\
